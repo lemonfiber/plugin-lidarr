@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "lidarr"
 name        = "Lidarr"
-version     = "0.18.0"
+version     = "0.19.0"
 description = "Watches for music and fetches it"
 without_it  = "Find and download music yourself"
 upstream    = "https://github.com/Lidarr/Lidarr"
